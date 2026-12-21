@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Maison Cartesius — Access code</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/brand/monogram.svg">
+    <script src="js/access.js"></script>
+    <script src="js/menu-dialogs.js" defer></script>
+    <script src="js/translations.js" defer></script>
+    <script src="js/language.js" defer></script>
+    <script src="js/forms.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header header_member">
+      <a class="header__brand" href="index.html" aria-label="Maison Cartesius">
+        <img class="header__logo" src="assets/images/brand/logo.svg" alt="" width="605" height="155"></a>
+      <details class="menu menu_member">
+        <summary class="menu__toggle" aria-label="Open menu">
+          <img src="assets/images/menu-icon.png" alt="" width="256" height="256">
+        </summary>
+        <nav class="menu__nav" aria-label="Maison menu">
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a class="menu__link" href="index.html">Maison</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="application.html">Membership application</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="login.html">Member access</a>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <nav class="nav nav_member guest-nav" aria-label="Membership">
+        <ul class="nav__list">
+          <li>
+            <a class="nav__link" href="application.html">Apply</a>
+          </li>
+          <li>
+            <a class="nav__link" href="login.html">Member access</a>
+          </li>
+        </ul>
+      </nav>
+      <a class="header__icon" href="login.html" aria-label="Member access">
+        <img src="assets/images/member-icon.png" alt="" width="256" height="256">
+      </a>
+    </header>
+    <main class="access-page login-page">
+      <h1>Access code</h1>
+      <form method="post" class="login-panel" id="reset-form">
+        <div class="field">
+          <input class="field__control" id="reset-email" name="reset-email" type="email" placeholder=" " required maxlength="120">
+          <label class="field__label" for="reset-email">Email address</label>
+          <span class="field__error" id="reset-email-error" hidden></span>
+        </div>
+        <button class="button button_primary" type="submit" disabled>Request access code</button>
+        <p class="demo-note" id="reset-message" hidden>Email recovery is currently unavailable.</p>
+        <a href="login.html">Back to member access</a>
+      </form>
+    </main>
+    <footer class="footer footer_member">
+      <div class="footer-brand"><img src="assets/images/brand/monogram.svg" alt="" width="314" height="332"><span>MAISON CARTESIUS</span></div>
+      <section class="contact">
+        <h2 class="contact__title">Contact</h2>
+        <address class="contact__address">+7 954 344 34 23<br>Cartesius-Maison@Maison.com</address>
+      </section>
+      <section class="info">
+        <h2 class="info__title">Information</h2>
+        <ul class="info__list">
+          <li>
+            <span>Terms of service</span>
+          </li>
+          <li>
+            <span>Privacy &amp; cookies</span>
+          </li>
+          <li>
+            <span>Payment &amp; delivery</span>
+          </li>
+        </ul>
+      </section>
+      <section class="social">
+        <h2 class="social__title">Follow</h2>
+        <ul class="social__list">
+          <li>Instagram</li>
+          <li>LinkedIn</li>
+          <li>Twitter</li>
+        </ul>
+      </section>
+      <div class="footer__bottom">
+        <small>© 2026 Cartesius Maison APS | CVR-NO. DK12345678 | Copenhagen, Denmark</small>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang__button" data-language="en" aria-pressed="true" lang="en">EN</button>
+          <span aria-hidden="true">\</span>
+          <button type="button" class="lang__button" data-language="da" aria-pressed="false" lang="da">DK</button>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

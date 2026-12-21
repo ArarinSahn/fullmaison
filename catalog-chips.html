@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" data-member-only>
+  <head>
+    <style>html[data-member-only]:not([data-member-authorized]) body{visibility:hidden}</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Maison Cartesius — Chips</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/brand/monogram.svg">
+    <script src="js/access.js"></script>
+    <script src="js/menu-dialogs.js" defer></script>
+    <script src="js/translations.js" defer></script>
+    <script src="js/language.js" defer></script>
+    <script src="js/catalog-data.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/catalog.js" defer></script>
+  </head>
+  <body class="page page_chips">
+    <header class="header header_member">
+      <a class="header__brand" href="club.html" aria-label="Maison Cartesius">
+        <img class="header__logo" src="assets/images/brand/logo.svg" alt="" width="605" height="155"></a>
+      <details class="menu menu_member">
+        <summary class="menu__toggle" aria-label="Open menu">
+          <img src="assets/images/menu-icon.png" alt="" width="256" height="256">
+        </summary>
+        <nav class="menu__nav" aria-label="Maison menu">
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a class="menu__link" href="club.html">Maison</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="manufactory.html">Manufactory</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="journal.html">Journal</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="account.html">Order list</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" data-sign-out href="index.html">Sign out</a>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <nav class="nav nav_member" aria-label="Collections">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="catalog-billiard.html">Billiard</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="catalog.html">Cards</a>
+          </li>
+          <li class="nav__item nav__item_active">
+            <a class="nav__link" href="catalog-chips.html" aria-current="page">Chips</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="catalog-dice.html">Dice</a>
+          </li>
+        </ul>
+      </nav>
+      <a class="header__icon" href="account.html" aria-label="Order list">
+        <img src="assets/images/member-icon.png" alt="" width="256" height="256">
+        <span class="cart-indicator" data-cart-count hidden>0</span>
+      </a>
+    </header>
+    <main class="catalog" id="main-content">
+      <section class="catalog__intro catalog__intro_editorial" aria-labelledby="catalog-title">
+        <div class="catalog__intro-copy">
+          <h1 class="catalog__title" id="catalog-title">Chips</h1>
+          <p class="catalog__text">Gaming chip sets with carefully chosen colours, clear markings and tactile surfaces. Explore the materials, dimensions and finishes of each collection.</p>
+        </div>
+        <img class="catalog__sketch" src="assets/images/sketches/chips.svg" alt="" width="640" height="360" aria-hidden="true">
+      </section>
+      <section aria-label="Chips products">
+        <h2 class="visually-hidden">Chips collection</h2>
+        <div class="toolbar">
+          <div class="toolbar__group">
+            <button class="toolbar__filter" type="button" data-filter-open aria-controls="catalog-filters" aria-haspopup="dialog">
+              <span class="toolbar__icon" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </span>Filters</button>
+            <span class="toolbar__count" id="catalog-count" role="status" aria-live="polite">2 pieces</span>
+            <button class="toolbar__clear" type="button" data-clear-filters hidden>Clear filters</button>
+          </div>
+          <label class="toolbar__label">Sort by <select class="toolbar__sort" id="catalog-sort" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: low to high</option>
+              <option value="price-high">Price: high to low</option>
+              <option value="name">Name</option>
+            </select>
+          </label>
+        </div>
+        <div class="catalog-grid" id="catalog-grid">
+          <article class="card" data-name="Crimson Signature" data-material="Composite" data-finish="Gold-tone" data-price="1450" data-position="0">
+            <a class="card__link" href="product-crimson-signature.html">
+              <div class="card__media">
+                <div class="photo ">
+                <img class="photo__img" src="assets/images/products/crimson-signature-catalog.webp" alt="Crimson Signature" width="360" height="360" loading="lazy">
+                </div>
+                <span class="card__price" data-money="1450">€1,450</span>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Crimson Signature</h3>
+              </div>
+            </a>
+          </article>
+          <article class="card" data-name="Noir d’Or" data-material="Composite" data-finish="Matte" data-price="1620" data-position="1">
+            <a class="card__link" href="product-noir-dor.html">
+              <div class="card__media">
+                <div class="photo ">
+                <img class="photo__img" src="assets/images/products/noir-dor-catalog.webp" alt="Noir d’Or" width="360" height="360" loading="lazy">
+                </div>
+                <span class="card__price" data-money="1620">€1,620</span>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Noir d’Or</h3>
+              </div>
+            </a>
+          </article>
+        </div>
+        <div class="catalog__empty" id="catalog-empty" hidden>
+          <h2>No pieces found</h2>
+          <p>Adjust your selections to see more of the collection.</p>
+          <button class="button button_ghost" type="button" data-clear-filters>Clear filters</button>
+        </div>
+      </section>
+    </main>
+    <dialog class="filters" id="catalog-filters" aria-labelledby="filter-title">
+      <form class="filters__form" id="filter-form">
+        <div class="filters__header">
+          <h2 class="filters__title" id="filter-title">Filters</h2>
+          <button class="filters__close" type="button" data-close-dialog aria-label="Close filters" autofocus>×</button>
+        </div>
+        <label class="filters__legend" for="filter-search">Search</label>
+        <input class="filters__input" type="search" id="filter-search" name="search" placeholder="Product name" autocomplete="off">
+        <fieldset class="filters__group">
+          <legend class="filters__legend">Material</legend>
+          <label class="filters__option">
+            <span>Composite</span>
+            <input class="filters__checkbox" type="checkbox" name="material" value="Composite">
+          </label>
+        </fieldset>
+        <fieldset class="filters__group">
+          <legend class="filters__legend">Finish</legend>
+          <label class="filters__option">
+            <span>Gold-tone</span>
+            <input class="filters__checkbox" type="checkbox" name="finish" value="Gold-tone">
+          </label>
+          <label class="filters__option">
+            <span>Matte</span>
+            <input class="filters__checkbox" type="checkbox" name="finish" value="Matte">
+          </label>
+        </fieldset>
+        <label class="filters__legend" for="filter-price">Price range</label>
+        <select class="filters__input" name="price" id="filter-price">
+          <option value="all">Any price</option>
+          <option value="under500">Under €500</option>
+          <option value="500to1500">€500–€1,500</option>
+          <option value="over1500">Over €1,500</option>
+        </select>
+        <div class="filters__actions">
+          <p class="filters__hint" id="filter-preview" aria-live="polite">2 matching pieces</p>
+          <button class="button filters__apply" type="submit">Use</button>
+          <button class="button button_ghost filters__reset" type="reset">Reset</button>
+        </div>
+      </form>
+    </dialog>
+    <footer class="footer footer_member">
+      <div class="footer-brand"><img src="assets/images/brand/monogram.svg" alt="" width="314" height="332"><span>MAISON CARTESIUS</span></div>
+      <section class="contact">
+        <h2 class="contact__title">Contact</h2>
+        <address class="contact__address">+7 954 344 34 23<br>Cartesius-Maison@Maison.com</address>
+      </section>
+      <section class="info">
+        <h2 class="info__title">Information</h2>
+        <ul class="info__list">
+          <li>
+            <span>Terms of service</span>
+          </li>
+          <li>
+            <span>Privacy &amp; cookies</span>
+          </li>
+          <li>
+            <span>Payment &amp; delivery</span>
+          </li>
+        </ul>
+      </section>
+      <section class="social">
+        <h2 class="social__title">Follow</h2>
+        <ul class="social__list">
+          <li>Instagram</li>
+          <li>LinkedIn</li>
+          <li>Twitter</li>
+        </ul>
+      </section>
+      <div class="footer__bottom">
+        <small>© 2026 Cartesius Maison APS | CVR-NO. DK12345678 | Copenhagen, Denmark</small>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang__button" data-language="en" aria-pressed="true" lang="en">EN</button>
+          <span aria-hidden="true">\</span>
+          <button type="button" class="lang__button" data-language="da" aria-pressed="false" lang="da">DK</button>
+        </div>
+      </div>
+    </footer>
+    <noscript>
+      <style>html[data-member-only]:not([data-member-authorized]) body{visibility:visible}html[data-member-only] body > :not(noscript){display:none}</style>
+      <p>JavaScript is required for member access. <a href="login.html">Member access</a>
+      </p>
+    </noscript>
+  </body>
+</html>

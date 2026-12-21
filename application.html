@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Maison Cartesius — Membership application</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/brand/monogram.svg">
+    <script src="js/access.js"></script>
+    <script src="js/menu-dialogs.js" defer></script>
+    <script src="js/translations.js" defer></script>
+    <script src="js/language.js" defer></script>
+    <script src="js/forms.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header header_member">
+      <a class="header__brand" href="index.html" aria-label="Maison Cartesius">
+        <img class="header__logo" src="assets/images/brand/logo.svg" alt="" width="605" height="155"></a>
+      <details class="menu menu_member">
+        <summary class="menu__toggle" aria-label="Open menu">
+          <img src="assets/images/menu-icon.png" alt="" width="256" height="256">
+        </summary>
+        <nav class="menu__nav" aria-label="Maison menu">
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a class="menu__link" href="index.html">Maison</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="application.html">Membership application</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="login.html">Member access</a>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <nav class="nav nav_member guest-nav" aria-label="Membership">
+        <ul class="nav__list">
+          <li>
+            <a class="nav__link" href="application.html">Apply</a>
+          </li>
+          <li>
+            <a class="nav__link" href="login.html">Member access</a>
+          </li>
+        </ul>
+      </nav>
+      <a class="header__icon" href="login.html" aria-label="Member access">
+        <img src="assets/images/member-icon.png" alt="" width="256" height="256">
+      </a>
+    </header>
+    <main class="access-page">
+      <section class="apply-panel">
+        <h1>Membership application</h1>
+        <p class="access-subtitle">Choose an individual or corporate application and enter the requested information. Access is granted only after approval.</p>
+        <div class="apply-type" role="group" aria-label="Membership type">
+          <button type="button" data-application-kind="individual" aria-pressed="true">Individual</button>
+          <button type="button" data-application-kind="corporate" aria-pressed="false">Corporate</button>
+        </div>
+        <form method="post" id="membership-form" autocomplete="off">
+          <fieldset data-application-panel="individual" class="apply-panel__fields">
+            <div class="apply-grid">
+              <div class="apply-col">
+                <div class="field">
+                  <input class="field__control" id="surname" name="surname" type="text" placeholder=" " required maxlength="120">
+                  <label class="field__label" for="surname">Surname</label>
+                  <span class="field__error" id="surname-error" hidden></span>
+                </div>
+                <div class="field">
+                  <input class="field__control" id="firstname" name="firstname" type="text" placeholder=" " required maxlength="120">
+                  <label class="field__label" for="firstname">First name</label>
+                  <span class="field__error" id="firstname-error" hidden></span>
+                </div>
+                <div class="field">
+                  <input class="field__control" id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+45 12 34 56 78" required>
+                  <label class="field__label" for="phone">Phone number with country code</label>
+                  <span class="field__error" id="phone-error" hidden></span>
+                </div>
+                <div class="field">
+                  <input class="field__control" id="email" name="email" type="email" placeholder=" " required maxlength="120">
+                  <label class="field__label" for="email">Email address</label>
+                  <span class="field__error" id="email-error" hidden></span>
+                </div>
+                <div class="field field_inline field_invitation">
+                  <input class="field__control" id="invitation" name="invitation" type="text" placeholder=" " maxlength="32">
+                  <label class="field__label" for="invitation">Invitation code (if available)</label>
+                  <span class="field__error" id="invitation-error" hidden></span>
+                </div>
+              </div>
+              <div class="apply-col">
+                <div class="field">
+                  <input class="field__control" id="country" name="country" type="text" placeholder=" " required maxlength="120">
+                  <label class="field__label" for="country">Country of residence</label>
+                  <span class="field__error" id="country-error" hidden></span>
+                </div>
+                <div class="field field_motivation">
+                  <textarea class="field__control" id="motivation" name="motivation" required placeholder=" " maxlength="1000"></textarea>
+                  <label class="field__label" for="motivation">Why would you like to join Maison Cartesius?</label>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+          <fieldset data-application-panel="corporate" class="apply-panel__fields" disabled hidden>
+            <div class="apply-grid">
+              <div class="apply-col">
+                <div class="field">
+                  <input class="field__control" id="company" name="company" type="text" placeholder=" " required maxlength="120">
+                  <label class="field__label" for="company">Company name</label>
+                  <span class="field__error" id="company-error" hidden></span>
+                </div>
+                <div class="field">
+                  <input class="field__control" id="contact-person" name="contact-person" type="text" placeholder=" " required maxlength="120">
+                  <label class="field__label" for="contact-person">Contact person</label>
+                  <span class="field__error" id="contact-person-error" hidden></span>
+                </div>
+                <div class="field">
+                  <input class="field__control" id="position" name="position" type="text" placeholder=" " required maxlength="120">
+                  <label class="field__label" for="position">Position</label>
+                  <span class="field__error" id="position-error" hidden></span>
+                </div>
+                <div class="field">
+                  <input class="field__control" id="corporate-email" name="corporate-email" type="email" placeholder=" " required maxlength="120">
+                  <label class="field__label" for="corporate-email">Corporate email address</label>
+                  <span class="field__error" id="corporate-email-error" hidden></span>
+                </div>
+              </div>
+              <div class="apply-col">
+                <div class="field">
+                  <input class="field__control" id="direct-phone" name="direct-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+45 12 34 56 78" required>
+                  <label class="field__label" for="direct-phone">Direct phone number with country code</label>
+                  <span class="field__error" id="direct-phone-error" hidden></span>
+                </div>
+                <fieldset class="apply-industry">
+                  <legend>Industry</legend>
+                  <label class="apply-check">
+                    <input class="filters__checkbox" type="radio" name="industry" value="Premium casino" required>
+                    <span>Premium casino</span>
+                  </label>
+                  <label class="apply-check">
+                    <input class="filters__checkbox" type="radio" name="industry" value="Boutique hotel / resort">
+                    <span>Boutique hotel / resort</span>
+                  </label>
+                  <label class="apply-check">
+                    <input class="filters__checkbox" type="radio" name="industry" value="Private members club">
+                    <span>Private members club</span>
+                  </label>
+                  <label class="apply-check">
+                    <input class="filters__checkbox" type="radio" name="industry" value="Interior design / architecture">
+                    <span>Interior design / architecture</span>
+                  </label>
+                  <label class="apply-check">
+                    <input class="filters__checkbox" type="radio" name="industry" value="Other">
+                    <span>Other</span>
+                  </label>
+                </fieldset>
+              </div>
+            </div>
+            <div class="field field_inline field_website">
+              <input class="field__control" id="website" name="website" required type="text" placeholder=" " maxlength="250">
+              <label class="field__label" for="website">Company website or LinkedIn</label>
+              <span class="field__error" id="website-error" hidden></span>
+            </div>
+          </fieldset>
+          <div class="apply-actions">
+            <button class="button button_primary" type="submit" disabled>Request access</button>
+            <label class="apply-check">
+              <input class="filters__checkbox" type="checkbox" required>
+              <span>I understand that access to Maison Cartesius is by invitation or application approval only.</span>
+            </label>
+            <label class="apply-check">
+              <input class="filters__checkbox" type="checkbox" required>
+              <span>I confirm that my contact details are correct and may be used to respond to my application.</span>
+            </label>
+          </div>
+          <p id="application-storage-error" class="field__error" role="alert" hidden></p>
+        </form>
+      </section>
+    </main>
+    <footer class="footer footer_member">
+      <div class="footer-brand"><img src="assets/images/brand/monogram.svg" alt="" width="314" height="332"><span>MAISON CARTESIUS</span></div>
+      <section class="contact">
+        <h2 class="contact__title">Contact</h2>
+        <address class="contact__address">+7 954 344 34 23<br>Cartesius-Maison@Maison.com</address>
+      </section>
+      <section class="info">
+        <h2 class="info__title">Information</h2>
+        <ul class="info__list">
+          <li>
+            <span>Terms of service</span>
+          </li>
+          <li>
+            <span>Privacy &amp; cookies</span>
+          </li>
+          <li>
+            <span>Payment &amp; delivery</span>
+          </li>
+        </ul>
+      </section>
+      <section class="social">
+        <h2 class="social__title">Follow</h2>
+        <ul class="social__list">
+          <li>Instagram</li>
+          <li>LinkedIn</li>
+          <li>Twitter</li>
+        </ul>
+      </section>
+      <div class="footer__bottom">
+        <small>© 2026 Cartesius Maison APS | CVR-NO. DK12345678 | Copenhagen, Denmark</small>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang__button" data-language="en" aria-pressed="true" lang="en">EN</button>
+          <span aria-hidden="true">\</span>
+          <button type="button" class="lang__button" data-language="da" aria-pressed="false" lang="da">DK</button>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

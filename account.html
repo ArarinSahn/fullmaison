@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-member-only>
+  <head>
+    <style>html[data-member-only]:not([data-member-authorized]) body{visibility:hidden}</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Maison Cartesius — Member area</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/brand/monogram.svg">
+    <script src="js/access.js"></script>
+    <script src="js/menu-dialogs.js" defer></script>
+    <script src="js/translations.js" defer></script>
+    <script src="js/language.js" defer></script>
+    <script src="js/catalog-data.js" defer></script>
+    <script src="js/cart.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header header_member">
+      <a class="header__brand" href="club.html" aria-label="Maison Cartesius">
+        <img class="header__logo" src="assets/images/brand/logo.svg" alt="" width="605" height="155"></a>
+      <details class="menu menu_member">
+        <summary class="menu__toggle" aria-label="Open menu">
+          <img src="assets/images/menu-icon.png" alt="" width="256" height="256">
+        </summary>
+        <nav class="menu__nav" aria-label="Maison menu">
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a class="menu__link" href="club.html">Maison</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="manufactory.html">Manufactory</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="journal.html">Journal</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="account.html">Order list</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" data-sign-out href="index.html">Sign out</a>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <nav class="nav nav_member" aria-label="Collections">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="catalog-billiard.html">Billiard</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="catalog.html">Cards</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="catalog-chips.html">Chips</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="catalog-dice.html">Dice</a>
+          </li>
+        </ul>
+      </nav>
+      <a class="header__icon" href="account.html" aria-label="Order list">
+        <img src="assets/images/member-icon.png" alt="" width="256" height="256">
+        <span class="cart-indicator" data-cart-count hidden>0</span>
+      </a>
+    </header>
+    <main class="account-page">
+      <section class="account-orders">
+        <h1>Your account</h1>
+        <p class="account-orders__welcome">Review your selected pieces, change quantities and submit an order request when ready.</p>
+        <div class="acquisition-list">
+          <h2>Order list</h2>
+          <div id="cart-empty" class="cart-empty">
+            <p>Your order list is empty.</p>
+            <a href="catalog.html" class="button button_ghost">Explore the collection</a>
+          </div>
+          <div id="cart-content" hidden>
+            <div class="order-table-wrap">
+              <table class="order-table">
+                <thead>
+                  <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th>
+                      <span class="visually-hidden">Remove</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody id="cart-rows"></tbody>
+              </table>
+            </div>
+            <div class="order-subtotal">
+              <span>Subtotal</span>
+              <output id="cart-subtotal">€0</output>
+            </div>
+            <p class="order-note">Your order request includes the selected pieces and quantities. A personal confirmation with payment and delivery details will follow by email.</p>
+            <button class="button button_secondary" id="request-acquisition" type="button">Request order</button>
+          </div>
+        </div>
+      </section>
+      <aside class="account-news" aria-labelledby="account-news-title">
+        <div class="account-news__header">
+          <h2 id="account-news-title">Maison journal</h2>
+          <a href="journal.html">View all news</a>
+        </div>
+        <div class="account-news__items">
+          <a class="story-card story-card_compact" href="story-mayfair.html">
+            <div class="editorial-photo editorial-photo_direct">
+              <img src="assets/images/editorial/mayfair-journal-cover.webp" alt="A green billiard table in an elegant private Mayfair salon" width="1536" height="1024" loading="lazy">
+            </div>
+            <time>Jan 8, 2026</time>
+            <h3>Mayfair: the art of a private salon</h3>
+          </a>
+          <a class="story-card story-card_compact" href="story-macau.html">
+            <div class="editorial-photo editorial-photo_direct">
+              <img src="assets/images/collection-hero.png" alt="A gold-ornamented card and green gaming chip" width="1024" height="572" loading="lazy">
+            </div>
+            <time>Jan 8, 2026</time>
+            <h3>Macau: East meets West</h3>
+          </a>
+          <a class="story-card story-card_compact" href="story-noir.html">
+            <div class="editorial-photo editorial-photo_direct">
+              <img src="assets/images/editorial/noir-editorial-cover.webp" alt="Black stone dice, a navy card deck and a gilded gaming chip on slate" width="1536" height="1024" loading="lazy">
+            </div>
+            <time>Sep 10, 2025</time>
+            <h3>Noir: the beauty of dark surfaces</h3>
+          </a>
+        </div>
+      </aside>
+    </main>
+    <footer class="footer footer_member">
+      <div class="footer-brand"><img src="assets/images/brand/monogram.svg" alt="" width="314" height="332"><span>MAISON CARTESIUS</span></div>
+      <section class="contact">
+        <h2 class="contact__title">Contact</h2>
+        <address class="contact__address">+7 954 344 34 23<br>Cartesius-Maison@Maison.com</address>
+      </section>
+      <section class="info">
+        <h2 class="info__title">Information</h2>
+        <ul class="info__list">
+          <li>
+            <span>Terms of service</span>
+          </li>
+          <li>
+            <span>Privacy &amp; cookies</span>
+          </li>
+          <li>
+            <span>Payment &amp; delivery</span>
+          </li>
+        </ul>
+      </section>
+      <section class="social">
+        <h2 class="social__title">Follow</h2>
+        <ul class="social__list">
+          <li>Instagram</li>
+          <li>LinkedIn</li>
+          <li>Twitter</li>
+        </ul>
+      </section>
+      <div class="footer__bottom">
+        <small>© 2026 Cartesius Maison APS | CVR-NO. DK12345678 | Copenhagen, Denmark</small>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang__button" data-language="en" aria-pressed="true" lang="en">EN</button>
+          <span aria-hidden="true">\</span>
+          <button type="button" class="lang__button" data-language="da" aria-pressed="false" lang="da">DK</button>
+        </div>
+      </div>
+    </footer>
+    <noscript>
+      <style>html[data-member-only]:not([data-member-authorized]) body{visibility:visible}html[data-member-only] body > :not(noscript){display:none}</style>
+      <p>JavaScript is required for member access. <a href="login.html">Member access</a>
+      </p>
+    </noscript>
+  </body>
+</html>

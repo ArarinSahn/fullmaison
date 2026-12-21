@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-member-only>
+  <head>
+    <style>html[data-member-only]:not([data-member-authorized]) body{visibility:hidden}</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Maison Cartesius — Noir d’Or</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/brand/monogram.svg">
+    <script src="js/access.js"></script>
+    <script src="js/menu-dialogs.js" defer></script>
+    <script src="js/translations.js" defer></script>
+    <script src="js/language.js" defer></script>
+    <script src="js/catalog-data.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/product.js" defer></script>
+  </head>
+  <body class="page page_chips">
+    <header class="header header_member">
+      <a class="header__brand" href="club.html" aria-label="Maison Cartesius">
+        <img class="header__logo" src="assets/images/brand/logo.svg" alt="" width="605" height="155"></a>
+      <details class="menu menu_member">
+        <summary class="menu__toggle" aria-label="Open menu">
+          <img src="assets/images/menu-icon.png" alt="" width="256" height="256">
+        </summary>
+        <nav class="menu__nav" aria-label="Maison menu">
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a class="menu__link" href="club.html">Maison</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="manufactory.html">Manufactory</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="journal.html">Journal</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="account.html">Order list</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" data-sign-out href="index.html">Sign out</a>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <nav class="nav nav_member" aria-label="Collections">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a class="nav__link" href="catalog-billiard.html">Billiard</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="catalog.html">Cards</a>
+          </li>
+          <li class="nav__item nav__item_active">
+            <a class="nav__link" href="catalog-chips.html" aria-current="page">Chips</a>
+          </li>
+          <li class="nav__item">
+            <a class="nav__link" href="catalog-dice.html">Dice</a>
+          </li>
+        </ul>
+      </nav>
+      <a class="header__icon" href="account.html" aria-label="Order list">
+        <img src="assets/images/member-icon.png" alt="" width="256" height="256">
+        <span class="cart-indicator" data-cart-count hidden>0</span>
+      </a>
+    </header>
+    <main class="product" id="main-content" data-product-id="noir-dor" data-product-price="1620">
+      <div class="product__nav">
+        <a class="product__back" href="catalog-chips.html">
+          <span aria-hidden="true">←</span>
+          <span>Back to collection</span>
+        </a>
+      </div>
+      <div class="product__layout">
+        <div class="gallery" data-gallery tabindex="0" aria-label="Product gallery">
+          <div class="gallery__viewport">
+            <figure class="gallery__slide" data-gallery-slide>
+              <div class="photo gallery__image">
+                <img class="photo__img" src="assets/images/products/noir-dor-portrait.webp" alt="Noir d’Or" width="360" height="360">
+              </div>
+              <figcaption class="gallery__caption">Product view</figcaption>
+            </figure>
+            <figure class="gallery__slide" data-gallery-slide hidden>
+              <div class="photo gallery__image">
+                <img class="photo__img" src="assets/images/products/noir-dor-detail.webp" alt="Noir d’Or" width="360" height="360">
+              </div>
+              <figcaption class="gallery__caption">Detail view</figcaption>
+            </figure>
+            <button class="gallery__arrow gallery__arrow_prev" type="button" data-gallery-prev aria-label="Previous image"></button>
+            <button class="gallery__arrow gallery__arrow_next" type="button" data-gallery-next aria-label="Next image"></button>
+          </div>
+          <div class="gallery__controls">
+            <div class="gallery__thumbs" data-gallery-thumbnails role="group" aria-label="Choose a photograph"></div>
+            <span class="gallery__count" data-gallery-position aria-live="polite">1 / 2</span>
+          </div>
+        </div>
+        <section class="product__info" aria-labelledby="product-title">
+          <h1 class="product__title" id="product-title">Noir d’Or</h1>
+          <p class="product__text">Matte black gaming chips with gold-tone edge details and a fine sunburst emblem.</p>
+          <p class="product__price" data-money="1620">€1,620</p>
+          <div class="product__purchase">
+            <button class="product__buy" type="button" data-acquisition-open>Buy now</button>
+            <div class="qty" role="group" aria-label="Quantity">
+              <button class="qty__button" type="button" data-quantity-minus aria-label="Decrease quantity" disabled>−</button>
+              <input class="qty__input" type="number" min="1" max="10" step="1" value="1" inputmode="numeric" aria-label="Quantity" id="product-quantity">
+              <button class="qty__button" type="button" data-quantity-plus aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+          <div class="specs product__specs">
+            <details class="specs__item" open>
+              <summary class="specs__summary">General information &amp; configuration</summary>
+              <p class="specs__text">100 black chips in a fitted presentation case. Diameter 39 mm, thickness 3.3 mm, weight 10 g per chip.</p>
+            </details>
+            <details class="specs__item">
+              <summary class="specs__summary">Materials &amp; construction</summary>
+              <p class="specs__property"><span>Material</span>: <strong>Composite</strong></p>
+            <ul class="specs__materials">
+              <li>Mineral-filled composite core</li>
+              <li>Black matte pigment</li>
+              <li>Gold-tone decorative edge inserts</li>
+              <li>Metallic printing ink for the emblem</li>
+              <li>Matte protective coating</li>
+              <li>Wooden case with black velvet lining</li>
+            </ul>
+            </details>
+            <details class="specs__item">
+              <summary class="specs__summary">Design &amp; customization</summary>
+              <p class="specs__text">Fine sunburst emblem, circular border and alternating gold-tone edge segments. The case may carry a personal inscription; chips have no assigned monetary value.</p>
+            </details>
+            <details class="specs__item">
+              <summary class="specs__summary">Surface &amp; care</summary>
+              <p class="specs__property"><span>Finish</span>: <strong>Matte</strong></p>
+            <p class="specs__text">Matte black faces with gold-tone edges. Clean gently with a soft cloth and avoid abrasive products.</p>
+            </details>
+          </div>
+        </section>
+      </div>
+    </main>
+    <div class="cart-toast" id="cart-toast" role="status" hidden>
+      <span data-cart-message></span>
+      <a href="account.html">View order list</a>
+    </div>
+    <footer class="footer footer_member">
+      <div class="footer-brand"><img src="assets/images/brand/monogram.svg" alt="" width="314" height="332"><span>MAISON CARTESIUS</span></div>
+      <section class="contact">
+        <h2 class="contact__title">Contact</h2>
+        <address class="contact__address">+7 954 344 34 23<br>Cartesius-Maison@Maison.com</address>
+      </section>
+      <section class="info">
+        <h2 class="info__title">Information</h2>
+        <ul class="info__list">
+          <li>
+            <span>Terms of service</span>
+          </li>
+          <li>
+            <span>Privacy &amp; cookies</span>
+          </li>
+          <li>
+            <span>Payment &amp; delivery</span>
+          </li>
+        </ul>
+      </section>
+      <section class="social">
+        <h2 class="social__title">Follow</h2>
+        <ul class="social__list">
+          <li>Instagram</li>
+          <li>LinkedIn</li>
+          <li>Twitter</li>
+        </ul>
+      </section>
+      <div class="footer__bottom">
+        <small>© 2026 Cartesius Maison APS | CVR-NO. DK12345678 | Copenhagen, Denmark</small>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang__button" data-language="en" aria-pressed="true" lang="en">EN</button>
+          <span aria-hidden="true">\</span>
+          <button type="button" class="lang__button" data-language="da" aria-pressed="false" lang="da">DK</button>
+        </div>
+      </div>
+    </footer>
+    <noscript>
+      <style>html[data-member-only]:not([data-member-authorized]) body{visibility:visible}html[data-member-only] body > :not(noscript){display:none}</style>
+      <p>JavaScript is required for member access. <a href="login.html">Member access</a>
+      </p>
+    </noscript>
+  </body>
+</html>

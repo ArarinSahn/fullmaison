@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Maison Cartesius — The private Maison</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/brand/monogram.svg">
+    <script src="js/access.js"></script>
+    <script src="js/menu-dialogs.js" defer></script>
+    <script src="js/translations.js" defer></script>
+    <script src="js/language.js" defer></script>
+    <script src="js/entrance.js" defer></script>
+  </head>
+  <body class="page">
+    <header class="header header_member">
+      <a class="header__brand" href="index.html" aria-label="Maison Cartesius">
+        <img class="header__logo" src="assets/images/brand/logo.svg" alt="" width="605" height="155"></a>
+      <details class="menu menu_member">
+        <summary class="menu__toggle" aria-label="Open menu">
+          <img src="assets/images/menu-icon.png" alt="" width="256" height="256">
+        </summary>
+        <nav class="menu__nav" aria-label="Maison menu">
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a class="menu__link" href="index.html">Maison</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="application.html">Membership application</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="login.html">Member access</a>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <nav class="nav nav_member guest-nav" aria-label="Membership">
+        <ul class="nav__list">
+          <li>
+            <a class="nav__link" href="application.html">Apply</a>
+          </li>
+          <li>
+            <a class="nav__link" href="login.html">Member access</a>
+          </li>
+        </ul>
+      </nav>
+      <a class="header__icon" href="login.html" aria-label="Member access">
+        <img src="assets/images/member-icon.png" alt="" width="256" height="256">
+      </a>
+    </header>
+    <main class="guest-home">
+      <section class="scene" aria-labelledby="intro-title">
+        <div class="stage">
+          <div class="intro">
+            <p class="intro__eyebrow">A private club</p>
+            <h1 id="intro-title">A place<br>for play.</h1>
+            <p>A private collection for members and invited guests.</p>
+          </div>
+          <div class="floor-shadow" aria-hidden="true"></div>
+          <div class="sphere" aria-hidden="true">
+            <div class="sphere__shell">
+              <span class="sphere__badge">8</span>
+            </div>
+          </div>
+          <div class="reveal">
+            <p class="reveal__eyebrow">Maison Cartesius</p>
+            <h2>Welcome<br>to Maison.</h2>
+            <span class="reveal__line" aria-hidden="true"></span>
+            <p>A club for people who love table games. You can join with an invitation or by sending an application.</p>
+          </div>
+          <div class="scroll-cue" aria-hidden="true">Scroll to discover more</div>
+          <div class="sequence-mark" aria-hidden="true"></div>
+        </div>
+      </section>
+      <section class="section public-invitation split" id="apply">
+        <img class="split__photo" src="assets/images/billiard-room.webp" alt="A softly lit private billiard room" loading="lazy" width="720" height="1280">
+        <div class="split__copy">
+          <h2>Membership at Maison Cartesius</h2>
+          <p>We make billiard equipment, playing cards, chips and dice for homes, clubs and collectors.</p>
+          <p>Individuals and companies can apply for membership. The full catalog is available once access has been approved.</p>
+          <div class="actions">
+            <a class="text-link" href="application.html">Apply for membership</a>
+            <a class="text-link" href="login.html">Member access</a>
+          </div>
+        </div>
+      </section>
+      <section class="section collections public-collections">
+        <h2>The Maison selection</h2>
+        <p class="section-intro">Four pieces from the collection. Members can see the full range and prices.</p>
+        <div class="selected-grid">
+          <a href="login.html" class="selected-piece selected-piece_billiard featured">
+            <div class="photo">
+                <img class="photo__img" src="assets/images/products/cartesian-spheres-public.webp" alt="Cartesian Spheres" width="442" height="442" loading="lazy">
+            </div>
+            <div class="featured__info">
+              <p>Billiard</p>
+              <h3>Cartesian Spheres</h3>
+            </div>
+          </a>
+          <a href="login.html" class="selected-piece selected-piece_cards featured">
+            <div class="photo">
+                <img class="photo__img" src="assets/images/products/golden-fleece-public.webp" alt="Golden Fleece" width="441" height="442" loading="lazy">
+            </div>
+            <div class="featured__info">
+              <p>Cards</p>
+              <h3>Golden Fleece</h3>
+            </div>
+          </a>
+          <a href="login.html" class="selected-piece selected-piece_chips featured">
+            <div class="photo">
+                <img class="photo__img" src="assets/images/products/noir-dor-public.webp" alt="Noir d’Or" width="441" height="442" loading="lazy">
+            </div>
+            <div class="featured__info">
+              <p>Chips</p>
+              <h3>Noir d’Or</h3>
+            </div>
+          </a>
+          <a href="login.html" class="selected-piece selected-piece_dice featured">
+            <div class="photo">
+                <img class="photo__img" src="assets/images/products/obsidian-pair-public.webp" alt="Obsidian Pair" width="442" height="442" loading="lazy">
+            </div>
+            <div class="featured__info">
+              <p>Dice</p>
+              <h3>Obsidian Pair</h3>
+            </div>
+          </a>
+        </div>
+        <a class="text-link public-collections__link" href="application.html">Request membership</a>
+      </section>
+      <section class="section partners-section">
+        <h2>Our partners</h2>
+        <p class="section-intro">The companies we work with.</p>
+        <ul class="partner-panel">
+          <li>
+            <img src="assets/images/partner-88.png" alt="Bugatti" loading="lazy">
+          </li>
+          <li>
+            <img src="assets/images/partner-87.png" alt="Julius Bär" loading="lazy">
+          </li>
+          <li>
+            <img src="assets/images/partner-89.png" alt="The Macallan" loading="lazy">
+          </li>
+          <li>
+            <img src="assets/images/partner-90.png" alt="Partner mark" loading="lazy">
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer footer_member">
+      <div class="footer-brand"><img src="assets/images/brand/monogram.svg" alt="" width="314" height="332"><span>MAISON CARTESIUS</span></div>
+      <section class="contact">
+        <h2 class="contact__title">Contact</h2>
+        <address class="contact__address">+7 954 344 34 23<br>Cartesius-Maison@Maison.com</address>
+      </section>
+      <section class="info">
+        <h2 class="info__title">Information</h2>
+        <ul class="info__list">
+          <li>
+            <span>Terms of service</span>
+          </li>
+          <li>
+            <span>Privacy &amp; cookies</span>
+          </li>
+          <li>
+            <span>Payment &amp; delivery</span>
+          </li>
+        </ul>
+      </section>
+      <section class="social">
+        <h2 class="social__title">Follow</h2>
+        <ul class="social__list">
+          <li>Instagram</li>
+          <li>LinkedIn</li>
+          <li>Twitter</li>
+        </ul>
+      </section>
+      <div class="footer__bottom">
+        <small>© 2026 Cartesius Maison APS | CVR-NO. DK12345678 | Copenhagen, Denmark</small>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang__button" data-language="en" aria-pressed="true" lang="en">EN</button>
+          <span aria-hidden="true">\</span>
+          <button type="button" class="lang__button" data-language="da" aria-pressed="false" lang="da">DK</button>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
