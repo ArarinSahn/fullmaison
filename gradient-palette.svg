@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="white-fabric" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%">
+    
+    <feColorMatrix type="matrix" values="0 0 6.25 0 -4.375
+                                        0 0 6.25 0 -4.375
+                                        0 0 6.25 0 -4.375
+                                        0 0 0 1 0"/>
+    <feComponentTransfer>
+      <feFuncR type="linear" slope=".129412" intercept=".870588"/>
+      <feFuncG type="linear" slope=".129412" intercept=".870588"/>
+      <feFuncB type="linear" slope=".137255" intercept=".862745"/>
+    </feComponentTransfer>
+  </filter>
+</svg>
