@@ -1,0 +1,117 @@
+:root {
+  --color-bg: #141416;
+  --color-surface: #1c1b1f;
+  --color-input: #040404;
+  --color-text: #e6e8e6;
+  --color-text-muted: #979898;
+  --color-accent: #f8d864;
+  --color-primary: #5c1010;
+  --color-secondary: #1d334a;
+  --color-success: #355e3b;
+  --color-warm: #3d2314;
+  --color-border: #888889;
+  --color-error: #ff8f8f;
+  --color-disabled: #36363a;
+  --color-on-gold: #040404;
+
+  --font-heading: "Cinzel", Georgia, serif;
+  --font-body: "Figtree", Arial, sans-serif;
+  --font-size-display: 4rem;
+  --font-size-h1: 2.5rem;
+  --font-size-h2: 1.75rem;
+  --font-size-h3: 1.25rem;
+  --font-size-body: 1rem;
+  --font-size-caption: .875rem;
+  --font-size-button: .875rem;
+  --font-size-nav: 1.25rem;
+  --font-size-hero: 3rem;
+  --font-size-intro: 2rem;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --line-height-body: 1.55;
+  --line-height-heading: 1.2;
+  --tracking-display: .12em;
+  --tracking-button: .12em;
+
+  --space-4: .25rem;
+  --space-8: .5rem;
+  --space-12: .75rem;
+  --space-16: 1rem;
+  --space-24: 1.5rem;
+  --space-32: 2rem;
+  --space-48: 3rem;
+  --space-64: 4rem;
+  --radius-12: .75rem;
+  --border-width: 1px;
+  --focus-width: 2px;
+  --focus-offset: 3px;
+
+  --container-content: 1135px;
+  --container-frame: 1440px;
+  --container-gutter: 16px;
+  --header-gutter: 30px;
+  --header-height: 100px;
+  --control-height: 58px;
+  --button-width: 330px;
+  --form-width: 480px;
+  --textarea-height: 116px;
+
+  --duration-fast: 160ms;
+  --duration-normal: 280ms;
+  --duration-sheen: 680ms;
+  --ease-refined: cubic-bezier(.22, 1, .36, 1);
+  --color-sheen: rgb(248 216 100 / 24%);
+  --shadow-gold: 0 0 0 2px rgb(248 216 100 / 11%), 0 6px 24px rgb(248 216 100 / 9%);
+  --shadow-press: 0 2px 6px rgb(0 0 0 / 28%);
+  --press-offset: 1px;
+  --lift-offset: -2px;
+  --label-rest: 50%;
+  --label-raised: var(--space-4);
+  --label-scale: .8;
+}
+
+:root {
+  --color-card: #222224;
+  --color-card-base: #171719;
+  --color-card-rule: #5d5941;
+  --color-rule: #414145;
+  --color-gold-ink: #e4ce83;
+  --color-backdrop: rgb(0 0 0 / 70%);
+  --color-photo-bg: #171719;
+  --color-card-gradient: linear-gradient(180deg,#383839,#252526);
+  --color-accent-gradient: linear-gradient(180deg,#f8e98f,#d0a83b);
+  --shadow-card: 0 12px 35px rgb(0 0 0 / 35%);
+  --shadow-drawer: 12px 0 55px rgb(0 0 0 / 50%);
+  --catalog-width: 1220px;
+  --drawer-width: 390px;
+  --catalog-gap: 32px;
+  --card-scale: 1.015;
+  --photo-scale: 1.045;
+  --card-price-size: 1.0625rem;
+  --photo-ratio: 1 / 1;
+  --header-icon-size: 22px;
+  --icon-button-size: 44px;
+  --radius-card: 10px;
+  --radius-small: 6px;
+  --drawer-edge: 24px;
+  --catalog-heading: clamp(2.4rem,4vw,3.8rem);
+  --product-heading: clamp(2.05rem,3.8vw,4rem);
+  --product-photo-width: clamp(16rem,44vw,32rem);
+  --duration-drawer: 320ms;
+  --font-size-small: .8125rem;
+  --space-20: 1.25rem;
+  --space-40: 2.5rem;
+}
+
+.page {
+  --collection-color: #f8d864;
+  --collection-ink: color-mix(in srgb, var(--collection-color) 76%, white);
+  --collection-line: color-mix(in srgb, var(--collection-ink) 65%, #232323);
+  --collection-glow: color-mix(in srgb, var(--collection-color) 24%, transparent);
+}
+.page_billiard { --collection-color: #355e3b; --collection-ink: #72ac7a; }
+.page_cards    { --collection-color: #f8d864; --collection-ink: #f8d864; }
+.page_chips    { --collection-color: #5c1010; --collection-ink: #c36b6b; }
+.page_dice     { --collection-color: #1d334a; --collection-ink: #759cc4; }

@@ -1,0 +1,32 @@
+/* Здесь только подключение стилей. Порядок не менять: нижние файлы перебивают верхние.
+   base = цвета и шрифты, layout = страницы, components = отдельные блоки. */
+@import url("base/normalize.css");
+@import url("base/fonts.css");
+@import url("base/variables.css");
+@import url("base/base.css");
+@import url("layout/site-header.css");
+@import url("layout/home.css");
+@import url("layout/site-footer.css");
+@import url("components/site-menu.css");
+@import url("components/catalog-nav.css");
+@import url("components/footer-contact.css");
+@import url("components/footer-information.css");
+@import url("components/footer-social.css");
+@import url("components/button.css");
+@import url("components/field.css");
+@import url("layout/catalog-page.css");
+@import url("layout/product-page.css");
+@import url("components/catalog-toolbar.css");
+@import url("components/catalog-grid.css");
+@import url("components/product-photo.css");
+@import url("components/catalog-card.css");
+@import url("components/filter-drawer.css");
+@import url("components/product-gallery.css");
+@import url("components/quantity-stepper.css");
+@import url("components/product-specs.css");
+@import url("layout/entrance.css");
+@import url("layout/maison-pages.css");
+@import url("layout/access-pages.css");
+@import url("layout/editorial-pages.css");
+@import url("layout/account.css");
+@import url("layout/maison-editorial.css");

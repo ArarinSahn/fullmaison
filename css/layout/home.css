@@ -1,0 +1,6 @@
+.home {
+  padding-block: var(--space-32);
+}
+.home > section + section {
+  margin-block-start: var(--space-48);
+}

@@ -1,0 +1,5 @@
+.contact__address {
+  font-style: normal;
+  margin-block: var(--space-8);
+  overflow-wrap: anywhere;
+}

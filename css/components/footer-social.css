@@ -1,0 +1,7 @@
+.social__list {
+  list-style: none;
+  margin-block-start: var(--space-8);
+}
+.social__item + .social__item {
+  margin-block-start: var(--space-4);
+}

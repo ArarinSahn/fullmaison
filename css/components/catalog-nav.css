@@ -1,0 +1,55 @@
+.nav__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-16);
+  list-style: none;
+}
+.nav__link {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-nav);
+  text-decoration: none;
+}
+.nav_member .nav__list {
+  gap: clamp(var(--space-12),3.2vw,var(--space-48));
+  align-items: center;
+}
+.nav_member .nav__link {
+  display: block;
+  padding-block: var(--space-8);
+  font-size: clamp(var(--font-size-caption),1.25vw,var(--font-size-nav));
+  letter-spacing: .04em;
+  text-decoration: none;
+  position: relative;
+  transition: color var(--duration-fast);
+}
+.nav_member .nav__link::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: var(--border-width);
+  background: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform var(--duration-normal) var(--ease-refined);
+}
+.nav_member .nav__link:hover::after,
+.nav__item_active > .nav__link::after {
+  transform: scaleX(1);
+}
+.nav__item_active > .nav__link {
+  color: var(--color-gold-ink);
+}
+@media (max-width: 767px) {
+  .nav_member .nav__list {
+    justify-content: space-between;
+    gap: var(--space-8);
+  }
+}
+
+.page .nav__item_active > .nav__link {
+  color: #fff;
+}
+.page .nav_member .nav__link::after {
+  background:var(--collection-ink);
+}

@@ -1,0 +1,92 @@
+.header {
+  min-height: var(--header-height);
+  max-width: var(--container-frame);
+  margin-inline: auto;
+  padding-inline: var(--header-gutter);
+  padding-block: var(--space-16);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-24);
+  border-bottom: var(--border-width) solid var(--color-surface);
+}
+.header__brand {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-h3);
+  text-decoration: none;
+}
+.header__member-link {
+  margin-inline-start: auto;
+}
+
+.header_member {
+  position: relative;
+  z-index: 100;
+  max-width: none;
+  background: var(--color-bg);
+  padding-block: var(--space-12);
+  flex-wrap: nowrap;
+  min-height: var(--header-height);
+  gap: var(--space-20);
+}
+.header_member .header__brand {
+  display: block;
+  flex: 0 1 clamp(180px, 20vw, 270px);
+  min-width: 0;
+}
+.header__logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 767px) {
+  .header_member .header__brand {
+    flex-basis: clamp(155px, 42vw, 215px);
+  }
+}
+.header__icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 var(--icon-button-size);
+  width: var(--icon-button-size);
+  height: var(--icon-button-size);
+  border: 0;
+  background: transparent;
+  color: var(--color-text);
+  border-radius: var(--radius-small);
+  cursor: pointer;
+  transition: background-color var(--duration-fast);
+}
+.header__icon:hover {
+  background: var(--color-surface);
+}
+.header__icon img {
+  width: var(--header-icon-size);
+  height: var(--header-icon-size);
+  object-fit: contain;
+}
+.header_member .nav {
+  margin-inline-start: auto;
+}
+@media (max-width: 767px) {
+  .header_member {
+    min-height: auto;
+    gap: var(--space-8);
+    padding-inline: var(--container-gutter);
+    flex-wrap: wrap;
+  }
+  .header_member > .header__icon {
+    margin-inline-start: auto;
+  }
+  .header_member > .nav {
+    order: 4;
+    width: 100%;
+    margin-inline-start: 0;
+  }
+}
+.header {
+  position:relative;
+  z-index:100;
+  background:rgba(20,20,22,.94);
+  backdrop-filter:blur(16px);
+}

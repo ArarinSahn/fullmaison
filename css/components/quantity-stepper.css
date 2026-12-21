@@ -1,0 +1,41 @@
+.qty {
+  display:flex;
+  align-items:center;
+  gap:0;
+  color:#fff;
+}
+.qty__button {
+  width:44px;
+  height:44px;
+  border:0;
+  color:#fff;
+  background:transparent;
+  font-size:1.6rem;
+  font-weight:800;
+  line-height:1;
+  transition:transform 180ms ease;
+}
+.qty__button:hover:not(:disabled) {
+  transform:scale(1.18);
+}
+.qty__button:disabled {
+  opacity:.64;
+  cursor:not-allowed;
+}
+.qty__input {
+  width:2.2rem;
+  height:44px;
+  padding:0;
+  text-align:center;
+  border:0;
+  background:transparent;
+  color:#fff;
+  font-size:1.6rem;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+  appearance:textfield;
+}
+.qty__input::-webkit-inner-spin-button,.qty__input::-webkit-outer-spin-button {
+  appearance:none;
+  margin:0;
+}

@@ -1,0 +1,7 @@
+.info__list {
+  list-style: none;
+  margin-block-start: var(--space-8);
+}
+.info__item + .info__item {
+  margin-block-start: var(--space-4);
+}

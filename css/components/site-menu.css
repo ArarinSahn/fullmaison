@@ -1,0 +1,110 @@
+.menu__toggle {
+  font-weight: var(--weight-semibold);
+}
+.menu__list {
+  list-style: none;
+}
+.menu__item {
+  margin-block-start: var(--space-8);
+}
+.menu_member {
+  position: relative;
+}
+.menu_member .menu__toggle {
+  display: grid;
+  place-items: center;
+  width: var(--icon-button-size);
+  height: var(--icon-button-size);
+  list-style: none;
+  border-radius: var(--radius-small);
+}
+.menu_member .menu__toggle::-webkit-details-marker {
+  display:none;
+}
+.menu_member .menu__toggle:hover {
+  background: var(--color-surface);
+}
+.menu_member .menu__toggle img {
+  width: var(--header-icon-size);
+  height: var(--header-icon-size);
+  object-fit: contain;
+}
+.menu_member .menu__nav {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 2;
+  min-width: 11rem;
+  padding: var(--space-16);
+  background: var(--color-card-base);
+  border: var(--border-width) solid var(--color-rule);
+  border-radius: var(--radius-small);
+  box-shadow: var(--shadow-card);
+}
+.menu_member .menu__link {
+  text-decoration: none;
+  display: block;
+  padding-block: var(--space-4);
+}
+@media (max-width: 374px) {
+  .menu_member .menu__nav {
+    left: auto;
+    right: 0;
+  }
+}
+.menu_member .menu__nav {
+  min-width:220px;
+  background:rgba(24,24,26,.90);
+  border:1px solid rgba(255,255,255,.15);
+  backdrop-filter:blur(24px) saturate(1.2);
+  -webkit-backdrop-filter:blur(24px) saturate(1.2);
+  padding:1rem 1.4rem;
+}
+.menu_member[open] .menu__nav {
+  animation:menu-reveal 250ms var(--ease-refined) both;
+}
+@keyframes menu-reveal {
+  from {
+    opacity:0;
+    transform:translateY(-8px)
+  }
+  to {
+    opacity:1;
+    transform:translateY(0)
+  }
+}
+.menu_member .menu__link {
+  font-family:var(--font-heading);
+  color:#fff;
+  padding:.45rem 0;
+}
+.menu_member .menu__link:hover {
+  color:var(--color-accent)
+}
+.header__icon {
+  position:relative;
+  text-decoration:none
+}
+.cart-indicator {
+  position:absolute;
+  top:3px;
+  right:0;
+  min-width:18px;
+  height:18px;
+  padding:0 4px;
+  border-radius:20px;
+  display:grid;
+  place-items:center;
+  background:var(--color-accent);
+  color:#040404;
+  font:600 10px var(--font-body);
+}
+@media(max-width:374px) {
+  .menu_member .menu__nav {
+    left:0;
+    right:auto;
+    max-width:calc(100vw - 120px);
+    min-width:0;
+    width:220px
+  }
+}

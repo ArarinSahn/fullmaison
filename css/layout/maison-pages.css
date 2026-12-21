@@ -1,0 +1,233 @@
+.section {
+  width:min(1135px,calc(100% - 2rem));
+  margin:auto;
+  padding:clamp(2.8rem,6vw,5.5rem) 0
+}
+.section>h2 {
+  font-size:clamp(1.9rem,3.6vw,3rem);
+  text-transform:uppercase;
+  margin-bottom:1.8rem;
+  color:#fff
+}
+.public-invitation,.philosophy {
+  text-align:center
+}
+.public-invitation p,.philosophy p {
+  max-width:65ch;
+  margin:0 auto 2rem;
+  line-height:1.7;
+  color:#e6e8e6;
+  letter-spacing:.04em
+}
+.public-invitation .button,.philosophy .button {
+  width:auto;
+  min-width:240px
+}
+.selected-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:1.25rem
+}
+.selected-piece {
+  display:flex;
+  flex-direction:column;
+  position:relative;
+  min-width:0;
+  border:1px solid transparent;
+  border-radius:8px;
+  overflow:hidden;
+  text-decoration:none;
+  color:#fff;
+  background:#1c1b1f
+}
+.selected-piece .photo {
+  aspect-ratio:3/4
+}
+.selected-piece figcaption,.selected-piece>span {
+  display:block;
+  text-align:center;
+  padding:1rem .5rem;
+  font:400 clamp(1rem,1.6vw,1.4rem) var(--font-heading)
+}
+.selected-piece_billiard {
+  border-color:#355e3b
+}
+.selected-piece_cards {
+  border-color:#a58f45
+}
+.selected-piece_chips {
+  border-color:#5c1010
+}
+.selected-piece_dice {
+  border-color:#1d334a
+}
+.partner-panel {
+  list-style:none;
+  padding:clamp(1rem,3.2vw,3rem);
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:1.3rem;
+  border-radius:8px;
+  background:#fff;
+  align-items:center
+}
+.partner-panel li {
+  display:grid;
+  place-items:center;
+  min-width:0
+}
+.partner-panel img {
+  width:100%;
+  max-width:210px;
+  height:auto;
+  object-fit:contain;
+  max-height:160px
+}
+.hero {
+  position:relative;
+  min-height:320px;
+  height:clamp(340px,42vw,650px);
+  overflow:hidden;
+  background:#171719
+}
+.hero>img {
+  width:100%;
+  height:100%;
+  object-fit:cover
+}
+.hero::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(transparent 35%,rgba(0,0,0,.6))
+}
+.hero__copy {
+  position:absolute;
+  z-index:1;
+  bottom:8%;
+  left:0;
+  right:0;
+  text-align:center;
+  color:#fff
+}
+.hero h1 {
+  font-size:clamp(2.4rem,5vw,4.5rem);
+  letter-spacing:.1em;
+  text-transform:uppercase
+}
+.hero a {
+  text-underline-offset:.35em
+}
+.journal-promo {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2rem;
+  align-items:center
+}
+.journal-promo>div:last-child {
+  text-align:center
+}
+.journal-promo h2 {
+  margin-bottom:1.5rem
+}
+@media(max-width:720px) {
+  .selected-grid,.partner-panel {
+    grid-template-columns:repeat(2,minmax(0,1fr))
+  }
+  .journal-promo {
+    grid-template-columns:1fr
+  }
+}
+
+.guest-home > .section {
+  width:100%;
+  margin:0;
+  padding:clamp(3rem,7vw,6rem) max(1rem,calc((100% - 1135px)/2));
+  border-top:2px solid #555351;
+  background:#141416;
+}
+.guest-home > .public-invitation {
+  background:#202020;
+}
+.guest-home > .partners-section {
+  background:#202020;
+  border-bottom:2px solid #555351;
+}
+.guest-home > .section > h2::after {
+  content:"";
+  display:block;
+  width:64px;
+  height:2px;
+  background:#f8d864;
+  margin-top:1rem;
+}
+.guest-home > .public-invitation > h2::after {
+  margin-inline:auto;
+}
+.guest-home > .section .section-intro {
+  margin-bottom:2rem;
+}
+.guest-home .section-intro {
+  max-width:65ch;
+  color:#c0c0c0;
+  font-size:.95rem;
+  line-height:1.65;
+  margin:-.7rem 0 1.8rem;
+}
+.club-home > .section {
+  width:100%;
+  margin:0;
+  padding:clamp(3rem,7vw,6rem) max(1rem,calc((100% - 1135px)/2));
+  border-top:2px solid #555351;
+  background:#141416;
+}
+.club-home > .philosophy,.club-home > .partners-section {
+  background:#202020;
+}
+.club-home > .journal-promo {
+  background:#1b1b1d;
+}
+.club-home .section-intro {
+  max-width:65ch;
+  color:#d0d0d0;
+  line-height:1.75;
+  margin:0 0 2rem;
+}
+.club-home .journal-promo .section-intro {
+  margin:0 auto 1.5rem;
+}
+.club-home > .section > h2::after {
+  content:"";
+  display:block;
+  width:64px;
+  height:2px;
+  background:#f8d864;
+  margin-top:1rem;
+}
+.club-home > .philosophy > h2::after {
+  margin-inline:auto;
+}
+
+.selected-piece__image {
+  position:relative;
+  overflow:hidden;
+  aspect-ratio:3/4;
+  background:#151515;
+}
+.selected-piece__image img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+.selected-piece__image img[src$="joker.webp"] {
+  object-position:50% 43%;
+}
+.selected-piece__image img[src$="green-table.webp"] {
+  object-position:50% 62%;
+}
+.selected-piece__image img[src$="blue-cards.webp"] {
+  object-position:50% 40%;
+}
